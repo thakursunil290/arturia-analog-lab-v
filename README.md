@@ -74,3 +74,4 @@ User presets are saved under `C:\ProgramData\Arturia\Analog Lab V\User Presets` 
 Arturia Analog Lab V is a trademark of Arturia. Windows 10 and Windows 11 are trademarks of Microsoft Corporation. V Collection and NKS are referenced for compatibility purposes only, and all other product names belong to their respective owners.
 
 <!-- m:14f3ab8e61 -->
+
